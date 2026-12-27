@@ -1,0 +1,12 @@
+targets:
+  - host: "192.168.1.10"
+    type: "zyxel"
+    port: 443
+  - host: "10.0.5.50"
+    type: "zoho_sdp"
+    port: 8080
+
+settings:
+  timeout: 5
+  user_agent: "AVCS-Auditor/1.0"
+  verify_ssl: false
